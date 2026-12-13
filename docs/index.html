@@ -16,6 +16,8 @@
 <link rel="preload" as="image" href="images/h05.jpg" fetchpriority="high">
 <link rel="stylesheet" href="film.css">
 <script defer src="film.js?v=8.0.0"></script>
+  <link rel="stylesheet" href="series/series.css">
+  <script defer src="series/series.js"></script>
 </head>
 <body>
 <svg class="defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -25,10 +27,28 @@
 <symbol id="play" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M5.5 3a1.2 1.2 0 0 1 1.8-1L22 11a1.2 1.2 0 0 1 0 2L7.3 22a1.2 1.2 0 0 1-1.8-1Z"/></symbol>
 <symbol id="close" viewBox="0 0 24 24"><path d="m4 4 16 16M4 20 20 4"/></symbol>
 <symbol id="git" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .8a11.5 11.5 0 0 0-3.65 22.4c.58.1.79-.25.79-.56v-2.1c-3.22.7-3.89-1.35-3.89-1.35-.52-1.32-1.28-1.68-1.28-1.68-1.05-.7.08-.7.08-.7 1.16.09 1.76 1.19 1.76 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.57-.3-5.27-1.28-5.27-5.71 0-1.26.45-2.29 1.19-3.1-.12-.3-.51-1.48.11-3.07 0 0 .98-.32 3.18 1.19a11.1 11.1 0 0 1 5.8 0c2.2-1.51 3.17-1.19 3.17-1.19.63 1.59.24 2.77.12 3.07a4.5 4.5 0 0 1 1.19 3.1c0 4.44-2.71 5.4-5.3 5.69.41.36.79 1.08.79 2.16v3.09c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .8Z"/></symbol>
+  <symbol id="series-arrow" viewBox="0 0 28 24"><path d="M2 12h24m-7-7 7 7-7 7"/></symbol>
 </svg>
 <a class="skip" href="#film">跳到影片</a>
 <header id="top">
-  <a class="brand" href="#top"><img alt="" src="tower.svg" width="32" height="44"><span>琉璃不灭</span></a>
+    <details class="diptych">
+      <summary aria-label="金陵双章，切换作品，当前为琉璃不灭">
+        <img src="tower.svg" alt=""><span>金陵双章</span>
+        <svg class="fold" aria-hidden="true" viewBox="0 0 16 16"><path d="m3 6 5 5 5-5"/></svg>
+      </summary>
+      <div class="chapter-list">
+        <a class="chapter-row" href="https://yxl-lab.github.io/shanhe-chuding/">
+          <img src="series/dawn.jpg" alt="" width="94" height="59" loading="lazy">
+          <span><small>晨篇 · 南京明故宫</small><strong>山河初定</strong></span>
+          <svg aria-hidden="true"><use href="#series-arrow"/></svg>
+        </a>
+        <div class="chapter-row" aria-current="page">
+          <img src="images/h05.jpg" alt="" width="94" height="59" loading="lazy">
+          <span><small>夜篇 · 大报恩寺</small><strong>琉璃不灭</strong></span>
+          <small class="here">本篇</small>
+        </div>
+      </div>
+    </details>
   <nav id="nav" aria-label="首页导航">
     <a href="#film">影片</a><a href="#scenes">六幕光影</a><a href="#album">手机影集</a><a href="#studio">开源工程</a>
   </nav>
@@ -86,6 +106,17 @@
   <div class="resources"><a href="https://github.com/yxl-lab/liuli-bumie/releases/download/v8.0.0/liuli-director.pdf">配音导演本 PDF</a><a href="media/zh.srt" download="琉璃不灭.srt">中文字幕 SRT</a><a href="https://github.com/yxl-lab/liuli-bumie/releases/tag/v8.0.0">全部片源和文件 ↗</a></div>
  </div>
 </section>
+<aside class="companion dawn" aria-label="金陵双章系列作品">
+  <a class="next-film" href="https://yxl-lab.github.io/shanhe-chuding/">
+    <img class="next-still" src="series/dawn.jpg" alt="" loading="lazy">
+    <div class="next-copy">
+      <p class="chapter-name">金陵双章<i></i>晨篇</p>
+      <h2>山河初定</h2>
+      <p class="chapter-note">晨光越过奉天殿的重檐，百官沿石道入朝。</p>
+      <span class="chapter-go">走进明故宫<svg aria-hidden="true"><use href="#series-arrow"/></svg></span>
+    </div>
+  </a>
+</aside>
 </main>
 <footer><a class="brand" href="#top"><img src="tower.svg" alt="">琉璃不灭</a><p>本片为历史空间的艺术推演。六张概念图由 AI 辅助制作，正片基于三维工程渲染，普通话旁白为合成声音。</p><a href="https://github.com/yxl-lab/liuli-bumie/blob/main/CREDITS.md">署名与许可 ↗</a></footer>
 <dialog id="viewer" aria-labelledby="viewer-title">
