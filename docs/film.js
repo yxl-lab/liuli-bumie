@@ -128,7 +128,8 @@ function step(dir){if(active)openFile((active-1+dir+24)%24+1)}
 $('#back').onclick=()=>step(-1);$('#forward').onclick=()=>step(1);
 swipe(photo,step);
 $('#dismiss').onclick=()=>dialog.close();
-dialog.addEventListener('close',clearMedia);
+// A queued close event can arrive after another clip has opened.
+dialog.addEventListener('close',()=>{if(!dialog.open)clearMedia()});
 dialog.onclick=e=>{if(e.target===dialog)dialog.close()};
 document.addEventListener('keydown',e=>{
   if(e.key==='Escape')menu(false);
