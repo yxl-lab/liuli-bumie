@@ -8,7 +8,7 @@
 
 展柜里，一头白象站在一块琉璃砖上。镜头越过象耳，回到明代南京的窑场。工匠把砖嵌入门券。入夜，镜头从一盏檐灯退到秦淮河岸。四秒钟里，大报恩寺琉璃塔与今天的玻璃塔在同一个位置交叠。
 
-<p><a href="https://yxl-lab.github.io/liuli-bumie/#watch"><picture><source media="(max-width: 680px)" srcset="docs/images/ticket-small.png"><img width="100%" alt="观看正片 · 普通话与中文字幕，右侧为官网二维码" src="docs/images/ticket-wide.png"></picture></a></p>
+<p><a href="https://yxl-lab.github.io/liuli-bumie/#watch"><picture><source media="(max-width: 960px)" srcset="docs/images/ticket-small.png"><img width="100%" alt="观看正片 · 普通话与中文字幕，右侧为官网二维码" src="docs/images/ticket-wide.png"></picture></a></p>
 
 <div align="center">
 
@@ -19,11 +19,11 @@
 <a id="mobile"></a>
 ## 手机影集
 
-[打包下载 24 项](https://github.com/yxl-lab/liuli-bumie/releases/download/v8.0.0/liuli-album-24.zip) · 19 张图片与 5 段视频，约 271 MB。
+[打包下载 24 项](https://github.com/yxl-lab/liuli-bumie/releases/download/v8.0.0/liuli-album-24.zip) · 19 张图、5 段视频
 
 ### 01–12　从概念图到成片
 
-点击大图可放大、翻页。每张概念图都配有一张标注时间码的成片对照图，也可以在官网[滑动对比六个场景](https://yxl-lab.github.io/liuli-bumie/#scenes)。
+点图放大，或[滑动对比概念图与成片](https://yxl-lab.github.io/liuli-bumie/#scenes)。
 
 <p align="center">
   <a href="https://yxl-lab.github.io/liuli-bumie/#item-01"><img width="100%" src="docs/images/c01.jpg" alt="01 展柜余光 · 场景概念图"></a><br>
@@ -90,10 +90,10 @@
 这段玻璃塔近景没有剪进正片。
 
 **23　[日檐 · 原生 24 fps](https://yxl-lab.github.io/liuli-bumie/#item-23)** · 00:06 · [MP4](https://yxl-lab.github.io/liuli-bumie/album/23.mp4)<br>
-以每秒 24 帧横移拍摄盘龙瓦当。720p，无声。
+横移拍摄盘龙瓦当。720p，无声。
 
 **24　[日檐 · 原生 60 fps](https://yxl-lab.github.io/liuli-bumie/#item-24)** · 00:06 · [MP4](https://yxl-lab.github.io/liuli-bumie/album/24.mp4)<br>
-沿相同路径以每秒 60 帧重拍。720p，无声。
+沿同一路径重拍。720p，无声。
 
 <a id="downloads"></a>
 ## 观看与下载
@@ -105,10 +105,10 @@
 画内中文字幕，约 92 MB，适合手机播放。
 
 **配音与字幕** · [导演本 PDF](https://github.com/yxl-lab/liuli-bumie/releases/download/v8.0.0/liuli-director.pdf) · [字幕 SRT](https://github.com/yxl-lab/liuli-bumie/releases/download/v8.0.0/liuli-zh.srt)<br>
-12 页分镜与配音说明，含 10 句旁白和 17 条字幕。
+12 页导演本，10 句旁白，17 条字幕。
 
 **手机影集** · [下载 ZIP](https://github.com/yxl-lab/liuli-bumie/releases/download/v8.0.0/liuli-album-24.zip) · [逐项浏览](#mobile)<br>
-保留全部 24 个原文件的名称和编号。
+保留原文件名和编号，约 271 MB。
 
 **文件校验** · [发行包 SHA-256](https://github.com/yxl-lab/liuli-bumie/releases/download/v8.0.0/SHA256SUMS.txt) · [影集清单](docs/album/manifest.json)
 
@@ -130,7 +130,9 @@
 - **渲染**　[Cycles 水面](production/scripts/ripple_pass.py) · [Metal 着色](production/scripts/light.metal)
 - **复拍**　[几何重建](production/scripts/rebuild.sh) · [生成影片](production/scripts/recapture.sh)
 
-仓库中的 `production/` 含源代码和配套素材，完整的 .blend 文件随 [GitHub Release](https://github.com/yxl-lab/liuli-bumie/releases/tag/v8.0.0) 单独提供。按 F12 可在 Cycles 中预览场景。正片使用 Apple Silicon、Metal、FFmpeg 与 VideoToolbox 的独立渲染路径，画面会有差异。
+源码和素材在 `production/` 目录下，完整的 .blend 文件见 [GitHub Release](https://github.com/yxl-lab/liuli-bumie/releases/tag/v8.0.0)。
+
+按 F12 可用 Cycles 预览场景。正片在 Apple Silicon 上使用 Metal、FFmpeg 和 VideoToolbox 渲染与封装，画面与预览有差异。
 
 ## 署名与使用
 
