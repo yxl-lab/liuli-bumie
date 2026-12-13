@@ -1,9 +1,10 @@
 <div align="center">
 
 # 琉璃不灭
-**T H E　L I G H T　T H A T　N E V E R　D I E D**
+**THE LIGHT THAT NEVER DIED**
 
-南京大报恩寺琉璃塔 · 三维动画短片 · 02:30 · 4K · 24 fps
+南京大报恩寺琉璃塔 · 三维动画短片<br>
+02:30 · 4K · 24 fps
 
 <a href="https://yxl-lab.github.io/liuli-bumie/"><img src="docs/images/liuli-bumie-qr.png" width="172" height="172" alt="《琉璃不灭》官网二维码，扫码或点击观看正片"></a>
 <br>
