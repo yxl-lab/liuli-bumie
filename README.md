@@ -1,26 +1,24 @@
+[![琉璃不灭 · The Light That Never Died｜秦淮灯影概念图。从秦淮河上望过去，先看见灯，才看见塔。点击进入官网](docs/images/film-cover.jpg)](https://yxl-lab.github.io/liuli-bumie/)
+
 <div align="center">
 
-# 琉璃不灭
-**THE LIGHT THAT NEVER DIED**
+**《琉璃不灭》** · 02:30 · 4K · 24 fps
 
-南京大报恩寺琉璃塔 · 三维动画短片<br>
-02:30 · 4K · 24 fps
+</div>
+
+展柜里，一头白象站在一块琉璃砖上。镜头越过它的耳缘，回到明代南京的窑场。砖被捧起，嵌入门券。入夜后，摄影机从一盏檐灯退到秦淮河岸。四秒钟里，大报恩寺琉璃塔与今天的玻璃塔在同一个位置交叠。
+
+这是三维动画短片《琉璃不灭》第八版的开放工程。影片采用普通话合成旁白，画面从 Blender 三维场景渲染。六张概念图用于设计构图与光色。明代建筑、点灯次序和现代城市景观含艺术推演。
+
+<div align="center">
+
+**[进入电影首页](https://yxl-lab.github.io/liuli-bumie/)　·　[播放正片](https://yxl-lab.github.io/liuli-bumie/#watch)　·　[手机影集](#mobile)　·　[下载 Blender 工程](https://github.com/yxl-lab/liuli-bumie/releases/download/v8.0.0/liuli-blender-v8.zip)**
 
 <a href="https://yxl-lab.github.io/liuli-bumie/"><img src="docs/images/liuli-bumie-qr.png" width="172" height="172" alt="《琉璃不灭》官网二维码，扫码或点击观看正片"></a>
 <br>
 <strong>手机扫码观影</strong> · <a href="https://yxl-lab.github.io/liuli-bumie/">点击进入官网</a>
 
-[![琉璃不灭 · 秦淮灯影，点击进入放映厅](docs/images/poster.jpg)](https://yxl-lab.github.io/liuli-bumie/)
-
-**[进入电影首页](https://yxl-lab.github.io/liuli-bumie/)　·　[播放正片](https://yxl-lab.github.io/liuli-bumie/#watch)　·　[手机影集](#mobile)　·　[下载 Blender 工程](https://github.com/yxl-lab/liuli-bumie/releases/download/v8.0.0/liuli-blender-v8.zip)**
-
 </div>
-
-> 从秦淮河上望过去，先看见灯，才看见塔。
-
-展柜里，一头白象站在一块琉璃砖上。镜头越过它的耳缘，回到明代南京的窑场。砖被捧起，嵌入门券。入夜后，摄影机从一盏檐灯退到秦淮河岸。四秒钟里，古塔与今天的玻璃塔在同一个位置交叠。
-
-这是《琉璃不灭》第八版的开放工程。影片采用普通话合成旁白，画面从 Blender 三维场景渲染。六张概念图用于设计构图与光色。明代建筑、点灯次序和现代城市景观含艺术推演。
 
 ## 观看与下载
 
