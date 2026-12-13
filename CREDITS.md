@@ -15,3 +15,5 @@
 - 普通话旁白使用本机 [Qwen3-TTS](https://github.com/QwenLM/Qwen3-TTS) 预设声音 Dylan 合成。环境声与音效由程序合成。未附模型权重或第三方录音库。
 - 六张场景概念图由 OpenAI 图像生成工具辅助制作，单独标注。正片依据三维工程渲染。片名与字幕以栅格形式合入，未分发系统字体。
 - 使用 Codex 辅助研究、编程与制作。Blender 求值网格、骨骼和摄影机，Cycles 计算水面微波法线，Apple Metal 执行成片着色与后期，FFmpeg 完成音画封装。工具及第三方资产保留原有许可与声明。
+
+网站标题采用 [Ma Shan Zheng](docs/type/README.md) 字体子集，按 SIL OFL 1.1 分发。配音导演本保留 PDF 文档所需字体子集。字体不适用原创美术的再授权。
