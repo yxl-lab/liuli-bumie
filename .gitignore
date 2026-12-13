@@ -1,0 +1,13 @@
+.DS_Store
+__pycache__/
+*.pyc
+*.blend[0-9]*
+*.blend
+*.zip
+*.log
+.env
+.env.*
+node_modules/
+tmp/
+renders/
+deliverables/
