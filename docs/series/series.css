@@ -150,3 +150,18 @@ a.chapter-row:hover svg { transform:translateX(4px); }
   .after-film { animation:credits-in .65s ease-out both; }
   @keyframes credits-in { from { opacity:0; } to { opacity:1; } }
 }
+
+.series-home {
+  border-top:1px solid #e6d4a925; display:flex; align-items:center; gap:10px;
+  padding:13px 4px 9px 0; color:var(--gold); font:500 15px/1.6 var(--chapter-face);
+  letter-spacing:.1em;
+}
+.series-home svg:last-child { margin-left:auto; width:23px; transition:transform .25s; }
+.series-home:hover { color:#fff5da; }
+.series-home:hover svg:last-child { transform:translateX(4px); }
+@media (max-height:400px) {
+  .chapter-list { max-height:calc(100dvh - 75px); overflow-y:auto; }
+  .chapter-row { padding:7px 0; }
+  .chapter-row img { width:26%; }
+  .series-home { padding-block:9px 6px; }
+}
