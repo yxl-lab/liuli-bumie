@@ -5,6 +5,10 @@
 
 南京大报恩寺琉璃塔 · 三维动画短片 · 02:30 · 4K · 24 fps
 
+<a href="https://yxl-lab.github.io/liuli-bumie/"><img src="docs/images/liuli-bumie-qr.png" width="172" height="172" alt="《琉璃不灭》官网二维码，扫码或点击观看正片"></a>
+<br>
+<strong>手机扫码观影</strong> · <a href="https://yxl-lab.github.io/liuli-bumie/">点击进入官网</a>
+
 [![琉璃不灭 · 秦淮灯影，点击进入放映厅](docs/images/poster.jpg)](https://yxl-lab.github.io/liuli-bumie/)
 
 **[进入电影首页](https://yxl-lab.github.io/liuli-bumie/)　·　[播放正片](https://yxl-lab.github.io/liuli-bumie/#watch)　·　[手机影集](#mobile)　·　[下载 Blender 工程](https://github.com/yxl-lab/liuli-bumie/releases/download/v8.0.0/liuli-blender-v8.zip)**
