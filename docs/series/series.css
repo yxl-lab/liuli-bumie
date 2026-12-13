@@ -111,10 +111,6 @@ a.chapter-row:hover svg { transform:translateX(4px); }
   .next-film:hover .next-still { transform:scale(1.025); }
   .next-film:hover svg { transform:translateX(7px); }
 }
-@media (prefers-reduced-motion:no-preference) {
-  @view-transition { navigation:auto; }
-  ::view-transition-group(root) { animation-duration:.38s; }
-}
 
 /* The film has ended. Leave playback, seeking and close controls available. */
 .after-film {
