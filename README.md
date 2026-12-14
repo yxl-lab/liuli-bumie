@@ -101,7 +101,7 @@
 **4K 正片** · [画内字幕](https://github.com/yxl-lab/liuli-bumie/releases/download/v8.0.0/liuli-4k-zh.mp4) · [可选字幕](https://github.com/yxl-lab/liuli-bumie/releases/download/v8.0.0/liuli-4k-switchable.mp4)<br>
 两版均为 3840 × 2160，可在普通话混音与纯环境声之间切换。
 
-**1080p 正片** · [在线观看](https://yxl-lab.github.io/liuli-bumie/#watch) · [下载 MP4](https://yxl-lab.github.io/liuli-bumie/media/liuli.mp4)<br>
+**1080p 正片** · [在线观看](https://yxl-lab.github.io/liuli-bumie/#watch) · [下载 MP4](https://yxl-lab.github.io/liuli-bumie/media/liuli.mp4?v=990272bc)<br>
 画内中文字幕，约 92 MB，适合手机播放。
 
 **配音与字幕** · [导演本 PDF](https://github.com/yxl-lab/liuli-bumie/releases/download/v8.0.0/liuli-director.pdf) · [字幕 SRT](https://github.com/yxl-lab/liuli-bumie/releases/download/v8.0.0/liuli-zh.srt)<br>

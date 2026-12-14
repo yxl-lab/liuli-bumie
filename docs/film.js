@@ -103,7 +103,7 @@ function clearMedia(){
 function openFile(n,start=0){
   active=n;
   clearMedia();
-  const f=n?files[n-1]:{src:'media/liuli.mp4',name:'琉璃不灭',time:'02:30',ext:'mp4',poster:'images/poster.jpg'};
+  const f=n?files[n-1]:{src:'media/liuli.mp4?v=990272bc',name:'琉璃不灭',time:'02:30',ext:'mp4',poster:'images/poster.jpg'};
   $('#viewer-title').textContent=(n?f.code+'　':'')+f.name;
   $('#count').textContent=n?pad(n)+'　/　24':'1080p　·　24 fps　·　普通话　·　中文字幕';
   $('#back').hidden=$('#forward').hidden=!n;
